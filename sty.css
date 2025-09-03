@@ -1,0 +1,28 @@
+img{
+    height:400px;
+    
+  }
+  
+  body{
+    background-color: #00cd85;
+    text-align:center;
+    
+  }
+  h1{
+    color: #00d0ff;
+    font-size:70px;
+    background-color: #000
+  }
+  li{
+    color: #00d0ff;
+    font-size:30px;
+  }
+  h2{
+    font-size:40px;
+    color: #000000;
+  }
+  hr{
+    border: none;
+    background-color: #000000;
+    height: 10px;
+  }

@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color: burlywood;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+/* main{ */
+    /* background-color: darkred; */
+/* } */
+h1{
+    font-size:128px ;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h2{
+    font-size: 48px ;
+    font-weight: 900;
+    
+}
+.Dev{
+    color: white;
+    background-color: darkred;
+    padding: 8px 16px;
+    transition: 4s;
+}
+.Dev:hover{
+    padding: 16px 32px ;
+    transition:1s;
+}
